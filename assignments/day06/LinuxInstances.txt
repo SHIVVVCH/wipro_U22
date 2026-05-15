@@ -1,0 +1,8 @@
+A Linux instance is a virtual server running a Linux distribution (Ubuntu, CentOS, Amazon Linux) on cloud infrastructure like AWS EC2, Google Compute Engine, or Azure. 
+They provide scalable compute capacity, typically accessed via SSH using key pairs.
+ Instances allow for flexible configurations, including various CPU, memory, and storage options.
+Key Aspects of Linux Instances:Provisioning: Launched via cloud consoles (e.g., AWS Console, Google Cloud Console) using Machine Images (AMIs).
+Connection: Securely accessed via SSH (e.g., ssh -i key.pem ec2-user@<public-ip>).
+Types: Instances range from burstable (t2.micro/t3.micro) for testing to high-memory/high-CPU for production.
+Storage: Primarily use persistent network storage (e.g., AWS EBS).
+Security: Configured using Security Groups acting as firewalls to restrict traffic.

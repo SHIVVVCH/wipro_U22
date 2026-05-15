@@ -1,0 +1,6 @@
+echo "hello"
+date
+sleep
+#!/bin/bash
+#this is the "shebang" tells the os which interpreter to use
+#lines starting with

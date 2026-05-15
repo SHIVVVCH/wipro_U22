@@ -1,0 +1,276 @@
+User: root(uid=0) |Message: 2026-04-12T00:05:01.619983+05:30 student CRON[31712]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T00:05:02.151412+05:30 student CRON[31712]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T00:15:01.638195+05:30 student CRON[31748]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T00:15:01.645088+05:30 student CRON[31748]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T00:17:01.653209+05:30 student CRON[31753]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T00:17:01.765040+05:30 student CRON[31753]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T00:25:01.671789+05:30 student CRON[31761]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T00:25:02.712824+05:30 student CRON[31761]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T00:35:01.688309+05:30 student CRON[31786]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T00:35:01.693424+05:30 student CRON[31786]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T00:45:01.704539+05:30 student CRON[31806]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T00:45:02.322808+05:30 student CRON[31806]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T00:55:01.725673+05:30 student CRON[31816]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T00:55:01.731972+05:30 student CRON[31816]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T01:05:01.745095+05:30 student CRON[31832]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T01:05:01.750355+05:30 student CRON[31832]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T01:15:01.767191+05:30 student CRON[31842]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T01:15:01.773342+05:30 student CRON[31842]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T01:17:01.786769+05:30 student CRON[31847]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T01:17:02.025486+05:30 student CRON[31847]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T01:25:01.803423+05:30 student CRON[31866]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T01:25:01.809602+05:30 student CRON[31866]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T01:35:01.821884+05:30 student CRON[31883]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T01:35:01.854989+05:30 student CRON[31883]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T01:45:01.838736+05:30 student CRON[31893]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T01:45:01.844343+05:30 student CRON[31893]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T01:55:01.854605+05:30 student CRON[31911]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T01:55:01.860102+05:30 student CRON[31911]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T02:05:01.871214+05:30 student CRON[31928]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T02:05:01.878018+05:30 student CRON[31928]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T02:15:01.886271+05:30 student CRON[31938]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T02:15:01.892025+05:30 student CRON[31938]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T02:17:01.900898+05:30 student CRON[31942]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T02:17:02.111934+05:30 student CRON[31942]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T02:25:01.916089+05:30 student CRON[31959]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T02:25:01.920789+05:30 student CRON[31959]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T02:35:01.934039+05:30 student CRON[32007]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T02:35:01.939864+05:30 student CRON[32007]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T02:45:01.953843+05:30 student CRON[32016]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T02:45:01.959352+05:30 student CRON[32016]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T02:55:01.971583+05:30 student CRON[32032]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T02:55:01.976142+05:30 student CRON[32032]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T03:05:01.986874+05:30 student CRON[32042]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T03:05:01.991194+05:30 student CRON[32042]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T03:10:02.000336+05:30 student CRON[32048]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T03:10:02.004692+05:30 student CRON[32048]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T03:15:01.014637+05:30 student CRON[32117]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T03:15:01.020885+05:30 student CRON[32117]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T03:17:01.032510+05:30 student CRON[32130]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T03:17:02.708006+05:30 student CRON[32130]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T03:25:01.053423+05:30 student CRON[32146]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T03:25:01.058896+05:30 student CRON[32146]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T03:30:01.069603+05:30 student CRON[32151]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T03:30:01.463862+05:30 student CRON[32151]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T03:35:01.085285+05:30 student CRON[32158]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T03:35:01.811747+05:30 student CRON[32158]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T03:45:01.101824+05:30 student CRON[32176]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T03:45:01.107737+05:30 student CRON[32176]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T03:55:01.127470+05:30 student CRON[32193]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T03:55:01.138004+05:30 student CRON[32193]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T04:05:01.150099+05:30 student CRON[32203]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T04:05:01.157471+05:30 student CRON[32203]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T04:15:01.174803+05:30 student CRON[32225]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T04:15:01.182210+05:30 student CRON[32225]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T04:17:01.192914+05:30 student CRON[32230]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T04:17:01.197804+05:30 student CRON[32230]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T04:25:01.210163+05:30 student CRON[32241]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T04:25:01.792973+05:30 student CRON[32241]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T04:35:01.228769+05:30 student CRON[32251]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T04:35:01.235099+05:30 student CRON[32251]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T04:45:01.247028+05:30 student CRON[32268]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T04:45:01.438803+05:30 student CRON[32268]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T04:55:01.264917+05:30 student CRON[32290]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T04:55:01.269501+05:30 student CRON[32290]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T05:05:01.280388+05:30 student CRON[32300]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T05:05:01.286297+05:30 student CRON[32300]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T05:15:01.298464+05:30 student CRON[32319]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T05:15:03.738097+05:30 student CRON[32319]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T05:17:01.315166+05:30 student CRON[32322]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T05:17:01.320357+05:30 student CRON[32322]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T05:25:01.336897+05:30 student CRON[32332]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T05:25:01.343789+05:30 student CRON[32332]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T05:35:01.355298+05:30 student CRON[32355]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T05:35:01.360763+05:30 student CRON[32355]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T05:45:01.378504+05:30 student CRON[32364]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T05:45:01.386008+05:30 student CRON[32364]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T05:55:01.399670+05:30 student CRON[32374]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T05:55:01.403349+05:30 student CRON[32374]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T06:05:01.415286+05:30 student CRON[32391]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T06:05:01.420142+05:30 student CRON[32391]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T06:15:01.431810+05:30 student CRON[32406]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T06:15:01.436622+05:30 student CRON[32406]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T06:17:01.445881+05:30 student CRON[32467]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T06:17:01.449760+05:30 student CRON[32467]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T06:25:01.460293+05:30 student CRON[32477]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root(uid=0) |Message: 2026-04-12T06:25:01.465657+05:30 student CRON[32478]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T06:25:01.466390+05:30 student CRON[32477]: pam_unix(cron:session): session closed for user root
+User: root |Message: 2026-04-12T06:25:01.468670+05:30 student CRON[32478]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T06:35:01.479942+05:30 student CRON[32496]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T06:35:01.485240+05:30 student CRON[32496]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T06:45:01.498526+05:30 student CRON[32507]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T06:45:01.503341+05:30 student CRON[32507]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T06:47:01.511162+05:30 student CRON[32511]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T06:47:01.516383+05:30 student CRON[32511]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T06:55:01.534307+05:30 student CRON[32527]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T06:55:01.540718+05:30 student CRON[32527]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T07:05:01.551769+05:30 student CRON[32544]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T07:05:01.557660+05:30 student CRON[32544]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T07:15:01.572954+05:30 student CRON[32555]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T07:15:01.581377+05:30 student CRON[32555]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T07:17:01.593656+05:30 student CRON[32558]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T07:17:01.599366+05:30 student CRON[32558]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T07:25:01.611360+05:30 student CRON[32575]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T07:25:01.619810+05:30 student CRON[32575]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T07:30:01.629039+05:30 student CRON[32582]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T07:30:01.632926+05:30 student CRON[32582]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T07:35:01.644394+05:30 student CRON[32590]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T07:35:01.681082+05:30 student CRON[32590]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T07:45:01.660246+05:30 student CRON[32624]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T07:45:01.667840+05:30 student CRON[32624]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T07:55:01.678455+05:30 student CRON[32640]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T07:55:01.682077+05:30 student CRON[32640]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T08:05:01.694128+05:30 student CRON[32659]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T08:05:01.698815+05:30 student CRON[32659]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T08:15:01.708352+05:30 student CRON[32670]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T08:15:01.713601+05:30 student CRON[32670]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T08:17:01.724154+05:30 student CRON[32675]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T08:17:01.827077+05:30 student CRON[32675]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T08:25:01.740105+05:30 student CRON[32698]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T08:25:01.744236+05:30 student CRON[32698]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T08:30:01.757588+05:30 student CRON[32708]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T08:30:01.761619+05:30 student CRON[32708]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T08:35:01.782482+05:30 student CRON[32717]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T08:35:01.791189+05:30 student CRON[32717]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T08:45:01.802263+05:30 student CRON[32727]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T08:45:01.807816+05:30 student CRON[32727]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T08:55:01.821495+05:30 student CRON[32752]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T08:55:01.828405+05:30 student CRON[32752]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T09:05:01.839993+05:30 student CRON[32762]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T09:05:01.845829+05:30 student CRON[32762]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T09:15:01.857085+05:30 student CRON[32778]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T09:15:01.861235+05:30 student CRON[32778]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T09:17:01.870837+05:30 student CRON[32782]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T09:17:03.661135+05:30 student CRON[32782]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T09:25:01.886202+05:30 student CRON[32792]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T09:25:01.960416+05:30 student CRON[32792]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T09:30:01.903514+05:30 student CRON[32797]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T09:30:02.891639+05:30 student CRON[32797]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T09:35:01.915945+05:30 student CRON[32805]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T09:35:02.316024+05:30 student CRON[32805]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T09:45:01.933790+05:30 student CRON[32821]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T09:45:01.939386+05:30 student CRON[32821]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T09:55:01.951398+05:30 student CRON[32847]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T09:55:02.340827+05:30 student CRON[32847]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T10:05:01.969984+05:30 student CRON[32857]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T10:05:01.976518+05:30 student CRON[32857]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T10:15:01.989479+05:30 student CRON[32874]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T10:15:02.061281+05:30 student CRON[32874]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T10:17:02.006127+05:30 student CRON[32878]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T10:17:02.013821+05:30 student CRON[32878]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T10:25:01.029555+05:30 student CRON[32889]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T10:25:01.036933+05:30 student CRON[32889]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T10:30:01.051830+05:30 student CRON[32895]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T10:30:01.058264+05:30 student CRON[32895]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T10:35:01.070940+05:30 student CRON[32912]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T10:35:01.261078+05:30 student CRON[32912]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T10:45:01.098999+05:30 student CRON[32941]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T10:45:01.107300+05:30 student CRON[32941]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T10:55:01.121416+05:30 student CRON[32950]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T10:55:01.127561+05:30 student CRON[32950]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T11:05:01.140442+05:30 student CRON[32980]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T11:05:01.146525+05:30 student CRON[32980]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T11:15:01.159637+05:30 student CRON[32990]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T11:15:01.167534+05:30 student CRON[32990]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T11:17:01.178215+05:30 student CRON[32994]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T11:17:01.184506+05:30 student CRON[32994]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T11:25:01.196960+05:30 student CRON[33005]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T11:25:01.204288+05:30 student CRON[33005]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T11:30:01.216377+05:30 student CRON[33009]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T11:30:01.229012+05:30 student CRON[33009]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T11:35:01.231863+05:30 student CRON[33025]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T11:35:01.238290+05:30 student CRON[33025]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T11:45:01.250228+05:30 student CRON[33036]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T11:45:01.255771+05:30 student CRON[33036]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T11:55:01.281498+05:30 student CRON[33048]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T11:55:01.658290+05:30 student CRON[33048]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T12:05:01.307599+05:30 student CRON[33065]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T12:05:01.314850+05:30 student CRON[33065]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T12:15:01.333227+05:30 student CRON[33075]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T12:15:01.339980+05:30 student CRON[33075]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T12:17:01.351461+05:30 student CRON[33087]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T12:17:01.356963+05:30 student CRON[33087]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T12:25:01.373974+05:30 student CRON[33099]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T12:25:01.384620+05:30 student CRON[33099]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T12:30:01.396824+05:30 student CRON[33112]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T12:30:01.402010+05:30 student CRON[33112]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T12:35:01.411647+05:30 student CRON[33121]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T12:35:01.424515+05:30 student CRON[33121]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T12:45:01.429216+05:30 student CRON[33130]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T12:45:01.437917+05:30 student CRON[33130]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T12:55:01.452887+05:30 student CRON[33147]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T12:55:01.458228+05:30 student CRON[33147]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T13:05:01.474741+05:30 student CRON[33157]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T13:05:01.562105+05:30 student CRON[33157]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T13:15:01.492845+05:30 student CRON[33167]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T13:15:01.497965+05:30 student CRON[33167]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T13:17:01.507890+05:30 student CRON[33171]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T13:17:01.573848+05:30 student CRON[33171]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T13:25:01.526009+05:30 student CRON[33188]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T13:25:01.532696+05:30 student CRON[33188]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T13:30:01.543570+05:30 student CRON[33193]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T13:30:01.550302+05:30 student CRON[33193]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T13:35:01.561557+05:30 student CRON[33203]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T13:35:01.568956+05:30 student CRON[33203]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T13:45:01.583326+05:30 student CRON[33214]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T13:45:01.591440+05:30 student CRON[33214]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T13:55:01.611110+05:30 student CRON[33232]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T13:55:01.619339+05:30 student CRON[33232]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T14:05:01.635114+05:30 student CRON[33251]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T14:05:01.642037+05:30 student CRON[33251]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T14:15:01.656825+05:30 student CRON[33264]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T14:15:01.720156+05:30 student CRON[33264]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T14:17:01.674562+05:30 student CRON[33274]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T14:17:01.680110+05:30 student CRON[33274]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T14:25:01.691181+05:30 student CRON[33293]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T14:25:01.697216+05:30 student CRON[33293]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T14:30:01.708002+05:30 student CRON[33298]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T14:30:01.716898+05:30 student CRON[33298]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T14:35:01.724096+05:30 student CRON[33309]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T14:35:01.829082+05:30 student CRON[33309]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T14:45:01.748629+05:30 student CRON[33550]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T14:45:01.755274+05:30 student CRON[33550]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T14:55:01.773133+05:30 student CRON[33652]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T14:55:01.780748+05:30 student CRON[33652]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T15:05:01.802254+05:30 student CRON[34028]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T15:05:01.808982+05:30 student CRON[34028]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T15:15:01.824801+05:30 student CRON[34668]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T15:15:01.832508+05:30 student CRON[34668]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T15:17:01.859638+05:30 student CRON[36174]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T15:17:01.868229+05:30 student CRON[36174]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T15:25:01.887128+05:30 student CRON[36285]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T15:25:01.894078+05:30 student CRON[36285]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T15:30:01.914524+05:30 student CRON[36688]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T15:30:01.920791+05:30 student CRON[36688]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T15:35:01.937990+05:30 student CRON[36738]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T15:35:01.946319+05:30 student CRON[36738]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T15:45:01.959355+05:30 student CRON[36796]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T15:45:01.965446+05:30 student CRON[36796]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T15:55:01.980609+05:30 student CRON[36881]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T15:55:01.987160+05:30 student CRON[36881]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T16:05:02.005504+05:30 student CRON[36940]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T16:05:02.012653+05:30 student CRON[36940]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T16:15:01.030680+05:30 student CRON[37136]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T16:15:01.038371+05:30 student CRON[37136]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T16:17:01.055497+05:30 student CRON[37236]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T16:17:01.062519+05:30 student CRON[37236]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T16:25:01.079384+05:30 student CRON[37300]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T16:25:01.085124+05:30 student CRON[37300]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T16:30:01.106603+05:30 student CRON[37345]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T16:30:01.113907+05:30 student CRON[37345]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T16:35:01.131111+05:30 student CRON[37419]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T16:35:01.137540+05:30 student CRON[37419]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T16:45:01.157687+05:30 student CRON[37787]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T16:45:01.165040+05:30 student CRON[37787]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T16:55:01.184922+05:30 student CRON[37852]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T16:55:01.192163+05:30 student CRON[37852]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T17:05:01.206012+05:30 student CRON[37949]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T17:05:01.212918+05:30 student CRON[37949]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T17:15:01.234983+05:30 student CRON[38026]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T17:15:01.242091+05:30 student CRON[38026]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T17:17:01.252651+05:30 student CRON[38052]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T17:17:01.258193+05:30 student CRON[38052]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T17:25:01.271240+05:30 student CRON[38139]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T17:25:01.484968+05:30 student CRON[38139]: pam_unix(cron:session): session closed for user root
+User: root(uid=0) |Message: 2026-04-12T17:30:01.297603+05:30 student CRON[38184]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+User: root |Message: 2026-04-12T17:30:01.379813+05:30 student CRON[38184]: pam_unix(cron:session): session closed for user root

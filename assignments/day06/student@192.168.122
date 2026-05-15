@@ -1,0 +1,20 @@
+Linux is an open-source, Unix-like operating system that began as a personal project by Finnish student Linus Torvalds in 1991. Since then, it has evolved from a hobbyist’s experiment into the world's most widely used operating system family, powering everything from smartphones and supercomputers to space vehicles.
+Key Milestones in Linux History1991: The Birth of the Kernel: While studying at the University of Helsinki,
+ Linus Torvalds became frustrated with the licensing of MINIX (a Unix-like teaching OS). On August 25, 1991,
+ he famously announced his "free operating system" project on a Usenet newsgroup,
+ stating it was "just a hobby, won't be big and professional like GNU".
+1992: Adoption of the GPL: Torvalds released the Linux kernel under the GNU General Public License (GPL).
+ This was a turning point, as it allowed developers to combine the kernel with free software tools from Richard 
+Stallman’s GNU Project to create a complete, functional operating system.
+Mid-1990s: The Rise of Distributions: As the system matured, "distributions" (distros) like Slackware (1993),
+ Debian (1993), Red Hat (1994), and SUSE (1994) were founded to package the kernel with user-friendly applications
+ and installers.1996: The Mascot: Torvalds chose Tux the penguin as the official Linux mascot after reportedly being 
+bitten by a small penguin during a visit to an Australian zoo.
+2000s: Corporate Support & Mobile Dominance: Major tech giants like IBM, Dell, and HP began investing heavily in Linux
+ for server use.
+ In 2008, Google launched Android, a mobile OS based on a modified Linux kernel, which eventually became the most popular mobile platform globally.
+Present Day: Ubiquity: Today, Linux runs 100% of the world's top 500 supercomputers and powers over 96% of the top 
+1 million web servers.
+ It is the backbone of the Internet of Things (IoT), cloud computing (including Microsoft Azure), and even the Mars
+ Ingenuity helicopter.Historical Timeline at a GlanceYearMilestone1991Linus Torvalds releases Linux version 0.01.1994Version 1.0 is released, marking the kernel as "mature".1998Major companies like IBM and Oracle announce support; Linux first appears on the TOP500 list.2004Ubuntu is first released, focusing on desktop usability.2011Linux kernel version 3.0 is released.2022Linux kernel version 6.0 is released.For a more detailed technical dive, you can explore the History of Linux on Wikipedia.Are you looking for information on a specific Linux distribution,
+ or would you like to know more about the GNU/Linux naming controversy? 

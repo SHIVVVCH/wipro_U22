@@ -1,0 +1,7 @@
+helloThis is with RDWR mode
+e
+This is with append mode
+This is with append mode
+This is with append mode
+This is with append mode
+This is with append mode
